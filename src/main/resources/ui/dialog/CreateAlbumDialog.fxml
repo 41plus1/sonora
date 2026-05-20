@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="20.0" stylesheets="@../style.css" styleClass="root" maxWidth="450.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1">
+    <padding>
+        <Insets bottom="30.0" left="30.0" right="30.0" top="30.0" />
+    </padding>
+
+    <Label text="Create New Album" styleClass="region-title" />
+
+    <VBox spacing="15.0" styleClass="form-card" VBox.vgrow="ALWAYS">
+        <padding>
+            <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+        </padding>
+
+        <VBox spacing="8.0">
+            <Label text="Album Name" styleClass="text--bold" />
+            <TextField fx:id="albumNameField" promptText="Give your album a name" />
+        </VBox>
+
+        <VBox spacing="8.0" VBox.vgrow="ALWAYS">
+            <Label text="Description" styleClass="text--bold" />
+            <TextArea fx:id="descriptionField" promptText="Add an optional description"
+                      prefRowCount="3" wrapText="true" styleClass="text-area"
+                      minHeight="80.0" prefHeight="100.0" />
+        </VBox>
+
+        <VBox spacing="8.0">
+            <Label text="Album Cover" styleClass="text--bold" />
+            <HBox spacing="10.0" alignment="CENTER_LEFT">
+                <TextField fx:id="fileNameField" promptText="No image selected" editable="false" HBox.hgrow="ALWAYS"/>
+                <Button fx:id="selectImageButton" text="Browse" styleClass="button-outline" />
+            </HBox>
+        </VBox>
+
+        <VBox spacing="8.0">
+            <Label text="Release Date" styleClass="text--bold" />
+            <DatePicker fx:id="releaseDatePicker" maxWidth="Infinity" promptText="Select date" editable="false" />
+        </VBox>
+    </VBox>
+
+    <HBox spacing="15.0" alignment="CENTER_RIGHT">
+        <Button fx:id="cancelButton" text="Cancel" styleClass="button-outline" prefWidth="120.0" />
+        <Button fx:id="saveButton" text="Create" styleClass="button-primary" prefWidth="120.0" />
+    </HBox>
+</VBox>

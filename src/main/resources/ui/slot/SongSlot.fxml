@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+
+<?import javafx.scene.text.TextFlow?>
+<?import javafx.scene.control.MenuButton?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.Menu?>
+<AnchorPane maxWidth="1.7976931348623157E308" stylesheets="@../style.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <Button fx:id="songButton" alignment="CENTER_LEFT" maxWidth="1.7976931348623157E308" mnemonicParsing="false" styleClass="song-card" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <graphic>
+            <HBox alignment="CENTER_LEFT" spacing="15.0">
+               <children>
+                  <ImageView fx:id="songPhoto" fitHeight="45.0" fitWidth="45.0" pickOnBounds="true" preserveRatio="false">
+                     <image>
+                        <Image url="@../images/placeHolder.png" />
+                     </image>
+                     <clip>
+                        <javafx.scene.shape.Rectangle x="0" y="0" width="45.0" height="45.0" arcWidth="12.0" arcHeight="12.0" />
+                     </clip>
+                  </ImageView>
+                  <VBox alignment="CENTER_LEFT" spacing="2.0" maxHeight="45.0" minHeight="45.0">
+                     <children>
+                        <Label fx:id="songName" styleClass="text--bold" text="Song Name" />
+                        <TextFlow fx:id="songUsers" maxHeight="18.0" prefHeight="18.0" />
+                     </children>
+                  </VBox>
+                  <Pane HBox.hgrow="ALWAYS" />
+                  <MenuButton fx:id="songOptions" mnemonicParsing="false" styleClass="button-circle" text="+">
+                     <items>
+                        <Menu fx:id="menuAddPlaylist" text="Add to playlist" />
+                        <Menu fx:id="menuRemovePlaylist" text="Remove from playlist" />
+                        <MenuItem fx:id="menuDeleteSong" text="Delete song" />
+                     </items>
+                  </MenuButton>
+                  <Label fx:id="songDuration" styleClass="slot-subtitle" text="0:00" />
+               </children>
+               <padding>
+                  <Insets bottom="5.0" left="5.0" right="15.0" top="5.0" />
+               </padding>
+            </HBox>
+         </graphic>
+      </Button>
+   </children>
+</AnchorPane>

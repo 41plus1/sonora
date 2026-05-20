@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.MenuButton?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.TextFlow?>
+
+<AnchorPane maxWidth="1.7976931348623157E308" styleClass="title-card" stylesheets="@../style.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <HBox alignment="CENTER_LEFT" spacing="30.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <children>
+            <ImageView fx:id="image" fitHeight="180.0" fitWidth="180.0" pickOnBounds="true" preserveRatio="false">
+               <image>
+                  <Image url="@../images/placeHolder.png" />
+               </image>
+               <clip>
+                  <Rectangle arcHeight="30.0" arcWidth="30.0" height="180.0" width="180.0" />
+               </clip>
+            </ImageView>
+
+            <VBox alignment="CENTER_LEFT" spacing="12.0" HBox.hgrow="ALWAYS">
+               <children>
+                  <Label fx:id="labelName" style="-fx-font-size: 48px; -fx-font-weight: 900;" styleClass="text--bold" text="Name" wrapText="true" />
+                  <Label fx:id="labelDescription" styleClass="slot-subtitle" text="Description" wrapText="true" />
+                  <TextFlow fx:id="labelOtherInfos" />
+               </children>
+            </VBox>
+         </children>
+         <padding>
+            <Insets bottom="40.0" left="40.0" right="80.0" top="40.0" />
+         </padding>
+      </HBox>
+
+      <MenuButton fx:id="menuEdit" mnemonicParsing="false" styleClass="button-circle" text="✎" AnchorPane.rightAnchor="25.0" AnchorPane.topAnchor="25.0">
+         <items>
+            <MenuItem fx:id="menuItemPhoto" mnemonicParsing="false" styleClass="custom-menu-item" text="Change photo" />
+            <MenuItem fx:id="menuItemName" mnemonicParsing="false" styleClass="custom-menu-item" text="Edit name" />
+            <MenuItem fx:id="menuItemDescription" mnemonicParsing="false" styleClass="custom-menu-item" text="Edit description" />
+         </items>
+      </MenuButton>
+   </children>
+</AnchorPane>

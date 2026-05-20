@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+
+<?import javafx.scene.text.TextFlow?>
+<AnchorPane prefWidth="170.0" styleClass="slot-card" stylesheets="@../style.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1">
+    <children>
+        <VBox alignment="TOP_CENTER" spacing="12.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+            <children>
+                <ImageView fx:id="albumPhoto" fitHeight="140.0" fitWidth="140.0" pickOnBounds="true" preserveRatio="false">
+                    <image>
+                        <Image url="@../images/placeHolder.png" />
+                    </image>
+                    <clip>
+                        <javafx.scene.shape.Rectangle width="140.0" height="140.0" arcWidth="25.0" arcHeight="25.0" />
+                    </clip>
+                </ImageView>
+                <VBox alignment="CENTER" spacing="4.0">
+                    <children>
+                        <Label fx:id="albumName" alignment="CENTER" styleClass="slot-title" text="Album Name" textAlignment="CENTER" wrapText="true" />
+                        <TextFlow fx:id="usersBox" prefWidth="140.0" maxWidth="140.0" prefHeight="35.0" maxHeight="35.0" textAlignment="CENTER" />
+                    </children>
+                </VBox>
+            </children>
+            <padding><Insets bottom="15.0" left="15.0" right="15.0" top="15.0" /></padding>
+        </VBox>
+    </children>
+</AnchorPane>
